@@ -11,3 +11,4 @@ print(get_response.json())             #prints as a pyton dict
 # print(get_response.status_code)
 # normal HTTP request - (returns) HTML
 # REST API HTTP request - (returns) JSON
+
