@@ -1,0 +1,14 @@
+django-rest
+=> Python API Client
+endpoint - An endpoint is a specific URL (path) on a server where an API resource can be accessed or manipulated.
+    It’s like the address where the client sends requests (GET, POST, PUT, DELETE, etc.) to interact with the server.
+
+for ex ->
+endpoint = "github.com" 
+when we put this in browser we are sending a request to github.com and it is returning html
+*An API can ave many endpoints  like- for ex - "github2.com"
+request is a API and get method is built into it (library API)
+REST API - web API
+
+normal HTTP request - (returns) HTML
+REST API HTTP request - (returns) JSON
